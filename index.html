@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
@@ -9,7 +10,7 @@
 
 <body>
     <nav class="nav">
-        <div class="logo">joss.</div>
+        <div class="logo">Joss.</div>
         <div class="nav-links">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
@@ -19,39 +20,45 @@
         </div>
     </nav>
 
-    <section class="hero">
-        <div class="hero-card glass">
-            <h1>hi, i’m joss.</h1>
-            <p>i build digital products that feel simple.</p>
+```
+<section class="hero">
+    <div class="hero-card glass" style="display:flex; flex-direction:column; align-items:center; gap:20px; padding:40px;">
+        <img src="assets/joss.jpg" alt="Joss photo" style="width:180px; height:auto; border-radius:16px; object-fit:cover;" />
+        <h1>Hello 👋🏻 I’m Joss.</h1>
+        <p>I build digital products that feel simple.</p>
 
-            <div class="tag-row">
-                <span class="tag glass">product manager</span>
-                <span class="tag glass">builder</span>
-                <span class="tag glass">storyteller</span>
-            </div>
+        <div class="tag-row">
+            <div class="tag">Product manager</div>
+            <div class="tag">Creator</div>
+            <div class="tag">Storyteller</div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <section class="featured">
-        <h2>Featured Projects</h2>
-        <div class="project-grid">
-            <a class="project-card glass" href="work.html">
-                <h3>Project One</h3>
-                <p>product details →</p>
-            </a>
+<section class="featured">
+    <h2>Featured work</h2>
+    <p>Here’s a quick selection of things I’ve built — quick, small, yet impactful.</p>
 
-            <a class="project-card glass" href="work.html">
-                <h3>Project Two</h3>
-                <p>product details →</p>
-            </a>
+    <div class="project-grid">
+        <a class="project-card glass" href="work.html">
+            <h3>Tiny Decision Helper</h3>
+            <p>a tiny app I built in under 30 minutes to help people choose faster.</p>
+        </a>
 
-            <a class="project-card glass" href="work.html">
-                <h3>Project Three</h3>
-                <p>product details →</p>
-            </a>
-        </div>
-    </section>
+        <a class="project-card glass" href="work.html">
+            <h3>iTRADE Mobile</h3>
+            <p>onboarding and investing experiences for canada’s next generation of investors.</p>
+        </a>
 
-    <footer>built by joss · hosted on netlify</footer>
+        <a class="project-card glass" href="work.html">
+            <h3>pet groomer finder (MVP)</h3>
+            <p>a small side project inspired by toronto pet owners.</p>
+        </a>
+    </div>
+</section>
+
+<footer>Built by Joss</footer>
+```
+
 </body>
 </html>
