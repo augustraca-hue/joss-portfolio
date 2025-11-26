@@ -22,18 +22,77 @@
 
 ```
 <section class="hero">
-    <div class="hero-card glass" style="display:flex; flex-direction:column; align-items:center; gap:20px; padding:40px;">
-        <img src="assets/joss.jpg" alt="Joss photo" style="width:180px; height:auto; border-radius:16px; object-fit:cover;" />
-        <h1>Hello 👋🏻 I’m Joss.</h1>
-        <p>I build digital products that feel simple.</p>
+  <div class="hero-image">
+    <img src="joss.jpg" alt="Joss photo">
+  </div>
 
-        <div class="tag-row">
-            <div class="tag">Product manager</div>
-            <div class="tag">Creator</div>
-            <div class="tag">Storyteller</div>
-        </div>
-    </div>
+  <div class="hero-text">
+    <h1>Hello 👋🏻 I’m Joss.</h1>
+    <p>I build digital products that feel simple.</p>
+    <p class="tags">Product manager · Creator · Storyteller</p>
+  </div>
 </section>
+
+<style>
+/* Hero layout */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  position: relative;
+}
+
+/* Photo styling */
+.hero-image img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  position: relative;
+  left: -20px; /* creates overlap */
+  top: 10px;   /* subtle vertical shift */
+  z-index: 2;
+}
+
+/* Text block */
+.hero-text {
+  max-width: 420px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.hero-text p {
+  font-size: 1.3rem;
+  margin: 0.3rem 0;
+}
+
+.tags {
+  opacity: 0.75;
+}
+
+/* Mobile fix */
+@media (max-width: 700px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    left: 0;
+    top: 0;
+    width: 180px;
+    height: 180px;
+  }
+}
+</style>
+
 
 <section class="featured">
     <h2>Featured work</h2>
